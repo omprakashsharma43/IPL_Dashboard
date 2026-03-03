@@ -1,6 +1,5 @@
 # IPL_Dashboard
-
-Hook: Analyzing 17 years of cricket data is one thing; making it actionable is another. 🏏📊
+Analyzing 17 years of cricket data is one thing; making it actionable is another. 🏏📊
 I recently built an IPL Analysis Dashboard (2008-2025) to explore the evolution of the world's biggest T20 league. By aggregating nearly two decades of match data, I wanted to see how performance trends have shifted.
 Key features of this dashboard:
 Dynamic Season Selection: Seamlessly toggle between seasons (like the 2025 stats shown!) to see immediate updates in KPIs.
