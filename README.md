@@ -78,23 +78,7 @@ The dataset used in this project contains IPL historical records from **2008–2
 
 # 📷 Dashboard Preview
 
-```markdown
+![Dashboard](https://github.com/omprakashsharma43/IPL_Dashboard/blob/main/Snapshot%20of%20Dashboard.png)
 [Dashboard](https://github.com/omprakashsharma43/IPL_Dashboard/blob/main/Snapshot%20of%20Dashboard.png)
-```
-
 ---
 
-
-# 👨‍💻 Author
-
-**Om Prakash Sharma**
-
-BCA Final Year Student
-
-Data Science & Machine Learning Enthusiast
-
-GitHub: https://github.com/yourusername
-
-LinkedIn: https://linkedin.com/in/yourprofile
-
----
